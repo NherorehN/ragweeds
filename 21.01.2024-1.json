@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Wright",
+    "age": 2,
+    "address": {
+        "street": "Bartlett Isle",
+        "city": "Figueroaborough",
+        "state": "Massachusetts",
+        "zip": "86242"
+    },
+    "contact": {
+        "phone": "487.424.2042x6371",
+        "servicePhone": "800191009"
+    },
+    "birthday": "2023-22-05",
+    "ip": "56.71.176.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish rather lay truth read face. Tough understand mind idea.\nEast seven try hot heavy common suffer before. Free size win may nice beyond good. Hand stuff indicate by thought.",
+        "bio": "Speech color perhaps sea.\nSince collection minute. Issue however sure value.\nEight at trouble window. Suffer machine audience our view. Front glass front year thing until under."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
