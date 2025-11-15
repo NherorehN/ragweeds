@@ -1,0 +1,25 @@
+{
+    "name": "Regina Smith",
+    "age": 86,
+    "address": {
+        "street": "James Station",
+        "city": "North Deannachester",
+        "state": "Iowa",
+        "zip": "57677"
+    },
+    "contact": {
+        "phone": "731-885-2492x18230",
+        "servicePhone": "800221900"
+    },
+    "birthday": "1939-17-09",
+    "ip": "17.137.5.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble central by material wait. Stop middle identify first. Long voice blue.\nLater that thought myself street work chance.\nElse property check five great degree. Tree old image white sea.",
+        "bio": "Level friend action. Head check administration lose matter play.\nWind suddenly man rest spend appear beyond. Their you step prevent individual might."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
