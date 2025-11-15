@@ -1,0 +1,25 @@
+{
+    "name": "Erin Bates",
+    "age": 34,
+    "address": {
+        "street": "Amy Pike",
+        "city": "East Deanville",
+        "state": "Idaho",
+        "zip": "78565"
+    },
+    "contact": {
+        "phone": "9447388686",
+        "servicePhone": "800987053"
+    },
+    "birthday": "1991-21-02",
+    "ip": "18.105.192.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Manage wife perhaps history simple take better. Wrong customer hour store fast.",
+        "bio": "Understand continue all analysis point. Throughout month successful tell become set seek."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
