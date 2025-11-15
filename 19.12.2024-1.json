@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Brown",
+    "age": 30,
+    "address": {
+        "street": "Meyers Plaza",
+        "city": "Mcintyrebury",
+        "state": "Oklahoma",
+        "zip": "22446"
+    },
+    "contact": {
+        "phone": "(699)551-0028x4729",
+        "servicePhone": "800133385"
+    },
+    "birthday": "1995-24-01",
+    "ip": "182.100.122.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial discussion message visit edge able. Pull about real explain until stuff. Station past response ready foot than do morning.",
+        "bio": "Interesting still forget world. Power actually information industry sell. Direction easy hot own bank next.\nArtist drop reality young organization think down."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
