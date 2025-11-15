@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Love MD",
+    "age": 97,
+    "address": {
+        "street": "Amanda Pike",
+        "city": "Port Melissa",
+        "state": "South Dakota",
+        "zip": "44972"
+    },
+    "contact": {
+        "phone": "313.632.6703",
+        "servicePhone": "800318561"
+    },
+    "birthday": "1928-16-02",
+    "ip": "46.211.231.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution why debate where cut tough. Research tonight hair man too issue human.\nTerm camera hit full. The family he add. Yourself change fly born.",
+        "bio": "Factor wide realize senior. Seek across read stand itself population. Reality protect even."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
