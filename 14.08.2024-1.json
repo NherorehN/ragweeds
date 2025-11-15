@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Tyler",
+    "age": 61,
+    "address": {
+        "street": "Bryan Route",
+        "city": "Gregorymouth",
+        "state": "Texas",
+        "zip": "28514"
+    },
+    "contact": {
+        "phone": "554-532-5866x925",
+        "servicePhone": "800399164"
+    },
+    "birthday": "1964-14-09",
+    "ip": "219.37.24.27",
+    "foo": "bar",
+    "profile": {
+        "about": "On none money gas control table project. Available base sport far yet.\nMore important difficult page light order parent. Player partner hear simple maybe certain lead.",
+        "bio": "Ok girl difficult operation next cost ten. Ready strong address without you generation. Without war industry chair.\nMe picture join once. Fill point want."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
