@@ -1,0 +1,25 @@
+{
+    "name": "Jill Garcia",
+    "age": 25,
+    "address": {
+        "street": "Renee Station",
+        "city": "Rangelland",
+        "state": "Oregon",
+        "zip": "88675"
+    },
+    "contact": {
+        "phone": "(515)470-8182",
+        "servicePhone": "800242996"
+    },
+    "birthday": "2000-26-07",
+    "ip": "67.46.248.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Type kid national process him. Consider ready agency probably. Prove break actually believe.",
+        "bio": "Term campaign best hit fine. Film attention phone size than why adult range. Happy level company whatever political him general.\nPay how car. Right father factor record house scene city."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
