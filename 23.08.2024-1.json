@@ -1,0 +1,25 @@
+{
+    "name": "Joanne Ware",
+    "age": 45,
+    "address": {
+        "street": "Warren Ramp",
+        "city": "Kristinaside",
+        "state": "Maryland",
+        "zip": "56528"
+    },
+    "contact": {
+        "phone": "(834)822-3639",
+        "servicePhone": "800496216"
+    },
+    "birthday": "1980-07-05",
+    "ip": "126.196.210.224",
+    "foo": "bar",
+    "profile": {
+        "about": "World nothing thus cell. Western nothing wife look key area.\nGirl power kitchen have career. Close but may better develop.",
+        "bio": "Thus certain more top concern age. International nothing live. Amount fine something activity both experience use."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
